@@ -22,9 +22,10 @@ redirect_from:
 <!-- <img align="right" alt="GIF" src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="100" title=" Say HI"> -->
 <img align="right" alt="GIF" src="images/icon.gif" width="100" title=" Say HI">
 
-I am currently pursuing my PhD 🔭 in Computer Science and Technology at Southwest Jiaotong University (SWJTU), under the mentorship of Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei). The main research directions of the master's degree are **image processing, AI 💻 + medical 🏥,** and the key research directions are imaging medicine and traditional Chinese medicine intelligent diagnosis. My current research interests lie in **time series 📈, OOD Generalization, and reliable AI**. I am committed to pushing the boundaries of these research areas and exploring the full potential of machine learning algorithms to contribute meaningfully to the world of technology.
+I am currently pursuing my PhD 🔭 in Computer Science and Technology at Southwest Jiaotong University (SWJTU), under the mentorship of Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei). My research lies at the intersection of **Service Computing**, **AI Infrastructure**, and **AIOps**, with a focus on intelligent computing environments and large-scale cluster systems. I am particularly interested in developing data-driven methods for workload prediction, anomaly detection, resource management, and performance diagnosis, while emphasizing robustness, interpretability, and uncertainty awareness in dynamic and heterogeneous computing infrastructures.
 
 <span style="color: red;">XIN WU</span> (Towards e<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-aware, <span style="color: red;">W</span>ide-domain, <span style="color: red;">U</span>ncertainty-aware AI) aims to develop trustworthy and generalizable AI systems by advancing large-scale data mining, interpretable modeling, OOD robustness, domain generalization, and uncertainty quantification.
+
 
 🤔 Only two things make me move.
 
@@ -269,13 +270,20 @@ Chinese Conference on Pattern Recognition and Computer Vision (PRCV), 2023.
 </div>
 <br>
 
-# 💻 Internships
+# Links
+Jennifier's paper writing [tips](https://cs.stanford.edu/people/widom/paper-writing.html).
+
+<!-- Jennifier's paper writing tips. Most of my papers follow this guideline. -->
+
+<br>
+
+<!-- # 💻 Internships
 - **Sep. 2022-July. 2023**, Intelligent TCM Research Intern,Jiangmen Central Hospital, Jiangmen, China.
 <br>
 
 # 🎖 Honors and Awards
 - **Sep. 2018:** Third Prize (Top 5%) in the 2018 Microsoft “Innovation Cup” Global College Student Technology Competition, China Region (Top 36 nationwide).				  
-- **Nov. 2018:** Outstanding Award (Top 10%) in the Fourth “Internet+” Innovation and Entrepreneurship Competition, Chongqing.
+- **Nov. 2018:** Outstanding Award (Top 10%) in the Fourth “Internet+” Innovation and Entrepreneurship Competition, Chongqing. -->
 <br>
 
 <p align="center">
