@@ -22,11 +22,21 @@ redirect_from:
 <!-- <img align="right" alt="GIF" src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="100" title=" Say HI"> -->
 <img align="right" alt="GIF" src="images/icon.gif" width="100" title=" Say HI">
 
-I am currently pursuing my PhD 🔭 in Computer Science and Technology at Southwest Jiaotong University (SWJTU), under the mentorship of Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei). My research lies at the intersection of **Service Computing**, **AI Infrastructure**, and **AIOps**, with a focus on intelligent computing environments and large-scale cluster systems. I am particularly interested in developing data-driven methods for workload prediction, anomaly detection, resource management, and performance diagnosis, while emphasizing robustness, interpretability, and uncertainty awareness in dynamic and heterogeneous computing infrastructures.
+<!-- I am currently pursuing my PhD 🔭 in Computer Science and Technology at Southwest Jiaotong University (SWJTU), under the mentorship of Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei). My research lies at the intersection of **Service Computing**, **AI Infrastructure**, and **AIOps**, with a focus on intelligent computing environments and large-scale cluster systems. I am particularly interested in developing data-driven methods for workload prediction, anomaly detection, resource management, and performance diagnosis, while emphasizing robustness, interpretability, and uncertainty awareness in dynamic and heterogeneous computing infrastructures. -->
 
 <!-- <span style="color: red;">XIN WU</span> (Towards e<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-aware, <span style="color: red;">W</span>ide-domain, <span style="color: red;">U</span>ncertainty-aware AI) is devoted to developing trustworthy and generalizable AI systems through advances in large-scale data mining, interpretable modeling, OOD robustness, domain generalization, and uncertainty quantification. -->
 
-Towards this vision, <span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) aims to build trustworthy, adaptive, and generalizable AI models by bridging large-scale data mining, interpretable learning, out-of-distribution (OOD) robustness, and uncertainty quantification.
+<!-- Towards this vision, <span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) aims to build trustworthy, adaptive, and generalizable AI models by bridging large-scale data mining, interpretable learning, out-of-distribution (OOD) robustness, and uncertainty quantification. -->
+
+I am currently pursuing my Ph.D. degree in Computer Science and Technology at Southwest Jiaotong University (SWJTU), where I am fortunate to be advised by Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei).
+
+XIN WU (Xtreme-scale, Interpretable, Novelty-resilient, Wide-domain, and Uncertainty-aware AI) represents my core research vision for building trustworthy, adaptive, and generalizable AI systems in dynamic cluster environments. Situated at the intersection of Service Computing, AI Infrastructure, and AIOps, my research interests include, but are not limited to:
+
+- <span style="color: blue;">Workload Prediction & Resource Management</span>: Developing data-driven and uncertainty-aware methodologies for dynamic resource provisioning and workload forecasting in dynamic computing infrastructures.
+
+- <span style="color: blue;">Anomaly Detection & Performance Diagnosis</span>: Building robust and interpretable models to detect system anomalies, isolate failure modes, and diagnose performance bottlenecks under non-stationary cluster workloads.
+
+- <span style="color: blue;">Trustworthy AI for Systems</span>: Advancing interpretable learning, out-of-distribution (OOD) robustness, and domain generalization to ensure the safety and reliability of autonomous cluster management.
 
 
 🤔 Only two things make me move.
