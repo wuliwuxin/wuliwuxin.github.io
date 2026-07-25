@@ -30,7 +30,7 @@ redirect_from:
 
 I am currently pursuing my Ph.D. degree in Computer Science and Technology at Southwest Jiaotong University (SWJTU), where I am fortunate to be advised by Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei).
 
-XIN WU (Xtreme-scale, Interpretable, Novelty-resilient, Wide-domain, and Uncertainty-aware AI) represents my core research vision for building trustworthy, adaptive, and generalizable AI systems in dynamic cluster environments. Situated at the intersection of Service Computing, AI Infrastructure, and AIOps, my research interests include, but are not limited to:
+<span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) represents my core research vision for building trustworthy, adaptive, and generalizable AI systems in dynamic cluster environments. Situated at the intersection of Service Computing, AI Infrastructure, and AIOps, my research interests include, but are not limited to:
 
 - <strong>Workload Prediction & Resource Management</strong>: Developing data-driven and uncertainty-aware methodologies for dynamic resource provisioning and workload forecasting in dynamic computing infrastructures.
 
