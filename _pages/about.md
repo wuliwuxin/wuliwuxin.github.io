@@ -32,11 +32,11 @@ I am currently pursuing my Ph.D. degree in Computer Science and Technology at So
 
 XIN WU (Xtreme-scale, Interpretable, Novelty-resilient, Wide-domain, and Uncertainty-aware AI) represents my core research vision for building trustworthy, adaptive, and generalizable AI systems in dynamic cluster environments. Situated at the intersection of Service Computing, AI Infrastructure, and AIOps, my research interests include, but are not limited to:
 
-- <span style="color: blue;">Workload Prediction & Resource Management</span>: Developing data-driven and uncertainty-aware methodologies for dynamic resource provisioning and workload forecasting in dynamic computing infrastructures.
+- <strong>Workload Prediction & Resource Management</strong>: Developing data-driven and uncertainty-aware methodologies for dynamic resource provisioning and workload forecasting in dynamic computing infrastructures.
 
-- <span style="color: blue;">Anomaly Detection & Performance Diagnosis</span>: Building robust and interpretable models to detect system anomalies, isolate failure modes, and diagnose performance bottlenecks under non-stationary cluster workloads.
+- <strong>Anomaly Detection & Performance Diagnosis</strong>: Building robust and interpretable models to detect system anomalies, isolate failure modes, and diagnose performance bottlenecks under non-stationary cluster workloads.
 
-- <span style="color: blue;">Trustworthy AI for Systems</span>: Advancing interpretable learning, out-of-distribution (OOD) robustness, and domain generalization to ensure the safety and reliability of autonomous cluster management.
+- <strong>Trustworthy AI for Systems</strong>: Advancing interpretable learning, out-of-distribution (OOD) robustness, and domain generalization to ensure the safety and reliability of autonomous cluster management.
 
 
 🤔 Only two things make me move.
