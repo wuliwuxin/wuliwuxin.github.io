@@ -271,7 +271,10 @@ Chinese Conference on Pattern Recognition and Computer Vision (PRCV), 2023.
 <br>
 
 # Links
-Jennifier's paper writing [tips](https://cs.stanford.edu/people/widom/paper-writing.html).
+<div style="font-size: 1.05em; line-height: 1.7;">
+- Jennifier's paper writing [tips](https://cs.stanford.edu/people/widom/paper-writing.html). I try to follow this guideline in my paper writing.
+- Andrew N's paper reading [tips](https://www.youtube.com/watch?v=733m6qBH-jI&t=145s). I try to follow this guideline in my paper reading.
+</div>
 
 <!-- Jennifier's paper writing tips. Most of my papers follow this guideline. -->
 
