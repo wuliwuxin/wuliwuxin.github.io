@@ -142,7 +142,7 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
 </div>
 <br>
 
-# 📝 Publications
+# 📝 Selected Papers
 
 <!-- paper 8 -->
 
