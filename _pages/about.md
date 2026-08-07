@@ -150,7 +150,7 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
 <div class='paper-box-image'><div><div class="badge">KDD 2026</div><img src='images/FTIF.png' loading="lazy" alt="VectorPainter"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Taming Multi-Dimensional Tail: A Factorized Tail-Interaction Framework for Hyperscale Cloud Workload Forecasting](https://openreview.net/pdf?id=3ys8IheFKl)
+[Taming Multi-Dimensional Tail: A Factorized Tail-Interaction Framework for Hyperscale Cloud Workload Forecasting](https://dl.acm.org/doi/10.1145/3770855.3817771)
 
 **Xin Wu**, Fei Teng (*), Chen Yang, Tianrui Li
 
