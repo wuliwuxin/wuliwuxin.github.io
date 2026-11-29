@@ -28,8 +28,8 @@ redirect_from:
 
 <!-- Towards this vision, <span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) aims to build trustworthy, adaptive, and generalizable AI models by bridging large-scale data mining, interpretable learning, out-of-distribution (OOD) robustness, and uncertainty quantification. -->
 
-I am currently pursuing my Ph.D. degree in Computer Science and Technology at Southwest Jiaotong University (SWJTU), where I am fortunate to be advised by Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei).
-I spent three months at Tsinghua University collaborating with Prof. [Dan Pei](https://www.cs.tsinghua.edu.cn/csen/info/1309/4699.htm).
+I am pursuing a Ph.D. in Computer Science and Technology at Southwest Jiaotong University (SWJTU) under the supervision of Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei).
+During my three-month research visit to Tsinghua University, my host advisor was Prof. [Dan Pei](https://www.cs.tsinghua.edu.cn/csen/info/1309/4699.htm).
 
 <span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) represents my core research vision for building trustworthy, adaptive, and generalizable AI systems in dynamic cluster environments. Situated at the intersection of Service Computing, AI Infrastructure, and AIOps, my research interests include, but are not limited to:
 
@@ -68,7 +68,8 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
     <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">Oct 2026</span>
   </td>
   <td style="padding: 6px 0; border: none;">
-    🏆 I was selected for the <strong>CAST Young Scientific Talent Cultivation Program for PhD Students</strong>（<span lang="zh-CN">中国科协青年科技人才培育工程博士生专项计划</span>）. 🎉
+    🏆 I was selected for the <strong>CAST Young Scientific Talent Cultivation Program for PhD Students</strong>. 🎉<br>
+    <span lang="zh-CN">中国科协青年科技人才培育工程博士生专项计划</span>
   </td>
 </tr>
 <tr>
@@ -76,7 +77,7 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
     <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">Oct 2026</span>
   </td>
   <td style="padding: 6px 0; border: none;">
-    🏆 I received the <strong>National Scholarship</strong>. 🎉
+    🏆 I received the <strong>National Scholarship</strong><span lang="zh-CN">（国家奖学金）</span>. 🎉
   </td>
 </tr>
 <tr>
