@@ -29,6 +29,7 @@ redirect_from:
 <!-- Towards this vision, <span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) aims to build trustworthy, adaptive, and generalizable AI models by bridging large-scale data mining, interpretable learning, out-of-distribution (OOD) robustness, and uncertainty quantification. -->
 
 I am currently pursuing my Ph.D. degree in Computer Science and Technology at Southwest Jiaotong University (SWJTU), where I am fortunate to be advised by Prof. [Fei Teng](https://faculty.swjtu.edu.cn/tengfei).
+I spent three months at Tsinghua University collaborating with Prof. [Dan Pei](https://www.cs.tsinghua.edu.cn/csen/info/1309/4699.htm).
 
 <span style="color: red;">XIN WU</span>  (<span style="color: red;">X</span>treme-scale, <span style="color: red;">I</span>nterpretable, <span style="color: red;">N</span>ovelty-resilient, <span style="color: red;">W</span>ide-domain, and <span style="color: red;">U</span>ncertainty-aware AI) represents my core research vision for building trustworthy, adaptive, and generalizable AI systems in dynamic cluster environments. Situated at the intersection of Service Computing, AI Infrastructure, and AIOps, my research interests include, but are not limited to:
 
@@ -54,6 +55,30 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
 <div style="max-height: 280px; overflow-y: auto; padding-right: 8px;">
 
 <table style="width:100%; border-collapse: collapse; border: none;">
+<tr>
+  <td style="white-space:nowrap; padding: 6px 10px 6px 0; vertical-align:top; border: none;">
+    <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">Nov 2026</span>
+  </td>
+  <td style="padding: 6px 0; border: none;">
+    🌏 I received funding from the <strong>China Scholarship Council (CSC)</strong> to study abroad. 🎉
+  </td>
+</tr>
+<tr>
+  <td style="white-space:nowrap; padding: 6px 10px 6px 0; vertical-align:top; border: none;">
+    <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">Oct 2026</span>
+  </td>
+  <td style="padding: 6px 0; border: none;">
+    🏆 I was selected for the <strong>CAST Young Scientific Talent Cultivation Program for PhD Students</strong>（<span lang="zh-CN">中国科协青年科技人才培育工程博士生专项计划</span>）. 🎉
+  </td>
+</tr>
+<tr>
+  <td style="white-space:nowrap; padding: 6px 10px 6px 0; vertical-align:top; border: none;">
+    <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">Oct 2026</span>
+  </td>
+  <td style="padding: 6px 0; border: none;">
+    🏆 I received the <strong>National Scholarship</strong>. 🎉
+  </td>
+</tr>
 <tr>
   <td style="white-space:nowrap; padding: 6px 10px 6px 0; vertical-align:top; border: none;">
     <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">May 2026</span>
