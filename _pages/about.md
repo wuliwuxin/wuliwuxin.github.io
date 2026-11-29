@@ -77,7 +77,7 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
     <span style="background:#e8f4fd; color:#1a73e8; border-radius:4px; padding:2px 8px; font-size:0.85em; font-weight:600;">Oct 2026</span>
   </td>
   <td style="padding: 6px 0; border: none;">
-    🏆 I received the <strong>National Scholarship</strong><span lang="zh-CN">（国家奖学金）</span>. 🎉
+    🏆 I received the <strong>National Scholarship</strong><span lang="zh-CN"> (国家奖学金)</span>. 🎉
   </td>
 </tr>
 <tr>
