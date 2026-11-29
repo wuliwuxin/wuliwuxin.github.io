@@ -69,7 +69,7 @@ If you are interested in any aspect of me, I would love to chat and collaborate,
   </td>
   <td style="padding: 6px 0; border: none;">
     🏆 I was selected for the <strong>CAST Young Scientific Talent Cultivation Program for PhD Students</strong>. 🎉<br>
-    <span lang="zh-CN">中国科协青年科技人才培育工程博士生专项计划</span>
+    <span lang="zh-CN">🎉 中国科协青年科技人才培育工程博士生专项计划 🎉</span>
   </td>
 </tr>
 <tr>
